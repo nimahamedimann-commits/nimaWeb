@@ -1,0 +1,95 @@
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background: url("black cat.jpg") no-repeat center center fixed; /* Hintergrundbild */
+  background-size: cover; /* Bild deckt gesamten Hintergrund ab */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  display: block; /* Flex entfernen, Block verwenden */
+}
+
+.quiz-container {
+  background: rgb(13, 13, 13);
+  padding: 2rem;
+  border-radius: 0 10px 10px 0; /* Nur rechts abgerundet */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 33vw; /* 1/3 der Seite */
+  min-width: 320px;
+  max-width: 600px;
+  height: 100vh; /* Deckt den Bildschirm von oben bis unten ab */
+  position: fixed; /* Bleibt immer links */
+  top: 0;
+  left: 0;
+  margin: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 10px 20px;
+  background: #0078d7;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005bb5;
+}
+
+.hidden {
+  display: none;
+}
+
+.antwort {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  background: white; /* Hintergrund weiß */
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid black; /* Schwarzer Rahmen */
+  color: blue; /* Antworttext blau */
+  position: relative;
+}
+
+.antwort:hover {
+  background: #ddd;
+}
+
+.fragezeichen {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%) rotate(180deg); /* Umdrehen */
+  font-size: 1.5em;
+  color: orange;
+  pointer-events: none;
+  transition: transform 0.3s;
+  display: none;
+}
+
+.antwort.ausgewaehlt .fragezeichen {
+  display: inline;
+}
+
+#frage {
+  border: 2px solid black; /* Schwarzer Rahmen */
+  color: rgb(200, 24, 24); /* Schwarzer Text für die Frage */
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
